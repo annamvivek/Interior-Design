@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.section {
+    padding: 60px 8%;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.heading p {
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 10px;
+    color: #A18459;
+}
+
+.heading h2 {
+    font-size: 35px;
+    margin-bottom: 12px;
+    font-family: 'Playfair Display', serif;
+    color: #29251F;
+}
+
+.heading span {
+    color: #777;
+    font-size: 15px;
+}
+
+.projects {
+    background-color: #EBE5DA;
+}
+
+.projects-grid {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 20px;
+    scrollbar-width: none;
+}
+
+.card {
+    position: relative;
+    min-width: 350px;
+    height: 380px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* .card:hover img {
+    transform: scale(1.08);
+} */
+ .card:hover img {
+    transform: translateXY(-9px);
+}
+.card:hover img {
+    border-bottom: 3px solid #B08D57;
+}
+
+.card:hover .explore-btn {
+    display: inline-block;
+}
+.info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    color: white;
+    background: linear-gradient( transparent, rgba(0, 0, 0, 0.85));
+}
+
+.info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.info p {
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+.location {
+    display: block;
+    font-size: 12px;
+    margin-top: 8px;
+    color: #E5D2B3;
+}
+
+.explore-btn {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 15px;
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.card:hover .explore-btn {
+    opacity: 1;
+}
+.card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.15);
+    opacity: 0;
+    transition: 0.5s;
+    pointer-events: none;
+}
+
+.card:hover::after {
+    opacity: 1;
+}
+.scroll-text {
+    text-align: right;
+    margin-top: 15px;
+    font-size: 11px;
+    color: #8A7658;
+}

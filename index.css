@@ -1,6 +1,3 @@
-/* =================================
-   PRICING SECTION
-================================= */
 
 .pricing {
     background-color: #F5F1E9;
@@ -152,11 +149,6 @@
 }
 
 
-
-/* =================================
-   SPECIAL OFFER SECTION
-================================= */
-
 .offer {
     min-height: 460px;
     display: flex;
@@ -242,10 +234,6 @@
     letter-spacing: 0.3px;
 }
 
-
-/* =================================
-   FAQ SECTION
-================================= */
 
 .faq {
     background-color: white;

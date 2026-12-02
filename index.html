@@ -1,12 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="index.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+
+    <title>ATELIER | Interior Design Studio</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
 </head>
+
 <body>
-    <p>Welcome to my website!</p>
+    <section class="consultation section" id="consultation">
+
+        <div class="section-heading">
+
+            <p>LET'S CREATE TOGETHER</p>
+
+            <h2>Book a Consultation</h2>
+
+            <span>
+                Tell us about your dream space.
+            </span>
+
+        </div>
+
+
+        <form class="consultation-form">
+
+            <div class="form-grid">
+
+                <div>
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Your name" required>
+                </div>
+
+
+                <div>
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Your email" required>
+                </div>
+
+
+                <div>
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="Your phone number">
+                </div>
+
+
+                <div>
+                    <label>Property Type</label>
+
+                    <select>
+                        <option>Select Property</option>
+                        <option>Apartment</option>
+                        <option>Independent House</option>
+                        <option>Villa</option>
+                        <option>Office</option>
+                        <option>Commercial Space</option>
+                    </select>
+
+                </div>
+
+
+                <div>
+                    <label>Design Package</label>
+
+                    <select>
+                        <option>Select Package</option>
+                        <option>Essential</option>
+                        <option>Premium</option>
+                        <option>Luxury</option>
+                    </select>
+
+                </div>
+
+
+                <div>
+                    <label>Approximate Budget</label>
+
+                    <select>
+                        <option>Select Budget</option>
+                        <option>Below ₹5 Lakhs</option>
+                        <option>₹5–10 Lakhs</option>
+                        <option>₹10–20 Lakhs</option>
+                        <option>Above ₹20 Lakhs</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <label>Tell us about your project</label>
+
+            <textarea rows="5" placeholder="Describe your dream space..."></textarea>
+
+
+            <button type="submit" class="primary-btn">
+                Request Consultation
+            </button>
+
+            <p class="form-note">
+                Demo form – submission is not connected to a backend.
+            </p>
+
+        </form>
+
+    </section>
+
+    <!-- NEWSLETTER -->
+
+    <section class="newsletter">
+
+        <h2>Stay Inspired.</h2>
+
+        <p>
+            Subscribe to receive interior design ideas
+            and inspiration.
+        </p>
+
+        <form class="newsletter-form">
+
+            <input type="email" placeholder="Enter your email address" required>
+
+            <button type="submit">
+                Subscribe
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="contact section" id="contact">
+
+        <div class="section-heading">
+
+            <p>GET IN TOUCH</p>
+
+            <h2>Let's Talk About Your Space</h2>
+
+            <span>
+                We'd love to hear about your next project.
+            </span>
+
+        </div>
+
+
+        <div class="contact-grid">
+
+            <div>
+                <h3>Visit Us</h3>
+                <p>Hyderabad, Telangana, India</p>
+            </div>
+
+
+            <div>
+                <h3>Email Us</h3>
+                <p>hello@atelier.com</p>
+            </div>
+
+
+            <div>
+                <h3>Call Us</h3>
+                <p>+91 98765 43210</p>
+            </div>
+
+        </div>
+
+    </section>
 </body>
-</html>

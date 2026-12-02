@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #292720;
+    background-color: #F5F1E9;
+}
+
+
+
+.section {
+    padding: 90px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading p {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--accent);
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.section-heading span {
+    color: #777;
+    font-size: 15px;
+}
+
+.primary-btn {
+    display: inline-block;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    background-color: #354638;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background-color:#8B7865;
+}
+.consultation {
+    background-color: #EBE5DA;
+}
+
+.consultation-form {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px;
+    background-color: white;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.consultation-form label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.consultation-form input,
+.consultation-form select,
+.consultation-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    background-color: #FAF9F6;
+    font-family: inherit;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+.consultation-form input:focus,
+.consultation-form select:focus,
+.consultation-form textarea:focus {
+    border-color: #8B7865;
+}
+
+.consultation-form textarea {
+    resize: vertical;
+}
+
+.form-note {
+    font-size: 11px;
+    color: #888;
+    margin-top: 15px;
+}
+
+.newsletter {
+    padding: 65px 7%;
+    text-align: center;
+    background-color: #354638;
+    color: white;
+}
+
+.newsletter h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.newsletter p {
+    color: #ddd;
+    margin-bottom: 25px;
+}
+
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    max-width: 500px;
+    margin: auto;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    outline: none;
+    min-width: 0;
+}
+
+.newsletter-form button {
+    padding: 15px 22px;
+    border: none;
+    background-color: #D9CBB8;
+    color: #292720;
+    cursor: pointer;
+}
+
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contact-grid div {
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.contact-grid h3 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+}
+
+.contact-grid p {
+    color: #777;
+    font-size: 14px;
+}

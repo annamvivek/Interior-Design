@@ -17,15 +17,6 @@ body {
     background-color: #F5F1E9;
 }
 
-:root {
-    --bg: #F5F1E9;
-    --secondary: #D9CBB8;
-    --accent: #8B7865;
-    --dark: #292720;
-    --green: #354638;
-    --white: #FFFFFF;
-}
-
 .section {
     padding: 90px 7%;
 }
@@ -38,7 +29,7 @@ body {
 .section-heading p {
     font-size: 12px;
     letter-spacing: 3px;
-    color: var(--accent);
+    color: #8B7865;
     margin-bottom: 12px;
 }
 
@@ -58,7 +49,7 @@ body {
     padding: 14px 25px;
     text-decoration: none;
     border-radius: 30px;
-    background-color: var(--green);
+    background-color: #354638;
     color: white;
     border: none;
     cursor: pointer;
@@ -66,7 +57,7 @@ body {
 }
 
 .primary-btn:hover {
-    background-color: var(--accent);
+    background-color: #8B7865;
 }
 
 
@@ -155,14 +146,14 @@ body {
 
 .process-card {
     padding: 30px;
-    border-left: 2px solid var(--accent);
-    background-color: var(--bg);
+    border-left: 2px solid #8B7865;
+    background-color: #F5F1E9;
 }
 
 .process-card span {
     font-family: 'Playfair Display', serif;
     font-size: 35px;
-    color: var(--accent);
+    color: #8B7865;
 }
 
 .process-card h3 {
@@ -196,7 +187,7 @@ body {
 
 .feature-card h3 {
     font-family: 'Playfair Display', serif;
-    color: var(--accent);
+    color: #8B7865;
     font-size: 35px;
     margin-bottom: 20px;
 }
@@ -210,51 +201,4 @@ body {
     color: #777;
     line-height: 1.7;
     font-size: 14px;
-}
-
-
-/* RESPONSIVE DESIGN */
-
-@media(max-width: 992px) {
-
-    .services-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .process-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .about {
-        gap: 35px;
-    }
-}
-
-@media(max-width: 650px) {
-
-    .section {
-        padding: 60px 5%;
-    }
-
-    .section-heading h2 {
-        font-size: 30px;
-    }
-
-    .services-grid,
-    .process-grid,
-    .features {
-        grid-template-columns: 1fr;
-    }
-
-    .about {
-        flex-direction: column;
-    }
-
-    .about-image img {
-        height: 300px;
-    }
-
-    .about-content h2 {
-        font-size: 32px;
-    }
 }
